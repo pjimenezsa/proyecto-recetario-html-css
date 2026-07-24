@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"
+    <meta name="viewport"content="width=device-width, initial-scale=1.0">
+    <title>Dulce recetario</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="/assets/img/muffinlogo.avif" alt="Logo del recetario (muffin)">
+        </div>
+        <hr>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="postres.html">Postres</a></li>
+                    <li><a href="recetas.html">Recetas</a></li>
+                </ul>
+            </nav>
+            <a href="contacto.html" class="btn"><button>Contacto</button></a>
+    </header>
+    <h1>Contacto</h1>
+    <div class="contenedor-formulario">
+        <form>
+            <label class="etiqueta-form" for="nombre">Nombre: </label>
+            <input type="text" id="nombre" placeholder="Escribe tu nombre" required minlength="3">
+            <label class="etiqueta-form" for="apellido">Apellido: </label>
+            <input type="text" id="apellido" placeholder="Escribe tu apellido" required minlength="3">
+            <label class="etiqueta-form" for="mail">Email: </label>
+            <input type="email" id="mail" placeholder="Escribe tu email" required>
+            <label class="etiqueta-form" for="pais">País: </label>
+            <select name="pais" id="pais">
+                <option value="México">México</option>
+                <option value="Paraguay">Paraguay</option>
+                <option value="Argentina">Argentina</option>
+                <option value="Chile">Chile</option>
+                <option value="Venezuela">Venezuela</option>
+                <option value="Colombia">Colombia</option>
+                <option value="Ecuador">Ecuador</option>
+                <option value="Perú">Perú</option>
+                <option value="Bolivia">Bolivia</option>
+            </select>
+            <label class="etiqueta-form" for="comentario">Comentario</label>
+            <textarea name="comentario" id="comentario" placeholder="Escribe tu comentario"></textarea>
+            <label class="etiqueta-form" for="motivo">Motivo de contacto: </label>
+            <input type="radio" id="motivo" name="motivo"><i>Soy repostero</i>
+            <input type="radio" id="motivo" name="motivo"><i>Me gustan los postres</i>
+            <input type="radio" id="motivo" name="motivo"><i>Comerciales</i>
+            <input type="radio" id="motivo" name="motivo"><i>Reclamos</i>
+
+            <input type="submit" value="Enviar">
+        </form>
+    </div>
+    
+    <footer class="footer">
+        <p>Derechos reservados &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
